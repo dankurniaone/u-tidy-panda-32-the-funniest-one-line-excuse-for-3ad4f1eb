@@ -6,4 +6,4 @@
 
 Entry for the make.fun bounty [The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb).
 
-`main.py` uses only the Python standard library. It writes one excuse to `entry.txt` in the output folder the grader provides. The cat keeps the left shoe. Run it with `python3 main.py`.
+`main.py` uses only the Python standard library. It writes one excuse to `entry.txt` in the output folder the grader provides. Miso warms the shoes she will not leave. Run it with `python3 main.py`.
